@@ -1,0 +1,371 @@
+Microsoft Windows [Version 10.0.26100.2033]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Brenda>mkdir
+The syntax of the command is incorrect.
+
+C:\Users\Brenda>mkdir djangogirls
+
+C:\Users\Brenda>cd djangogirls
+
+C:\Users\Brenda\djangogirls>python3 -m venv myvenv
+Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+
+C:\Users\Brenda\djangogirls>python -m venv myvenv
+
+C:\Users\Brenda\djangogirls> myenv\Scripts\activate
+The system cannot find the path specified.
+
+C:\Users\Brenda\djangogirls>myvenv\Scripts\activate
+
+(myvenv) C:\Users\Brenda\djangogirls> python -m pip install --upgrade pip
+Requirement already satisfied: pip in .\myvenv\Lib\site-packages (26.1.2)
+
+(myvenv) C:\Users\Brenda\djangogirls> type nul > requirements.txt
+
+(myvenv) C:\Users\Brenda\djangogirls> cd
+C:\Users\Brenda\djangogirls
+
+(myvenv) C:\Users\Brenda\djangogirls> echo Django~=5.2.12 >>requirements.txt
+
+(myvenv) C:\Users\Brenda\djangogirls>pip install -r requirments.txt
+ERROR: Could not open requirements file: [Errno 2] No such file or directory: 'requirments.txt'
+
+(myvenv) C:\Users\Brenda\djangogirls>pip install -r requirements.txt
+Collecting Django~=5.2.12 (from -r requirements.txt (line 1))
+  Downloading django-5.2.15-py3-none-any.whl.metadata (4.1 kB)
+Collecting asgiref>=3.8.1 (from Django~=5.2.12->-r requirements.txt (line 1))
+  Downloading asgiref-3.11.1-py3-none-any.whl.metadata (9.3 kB)
+Collecting sqlparse>=0.3.1 (from Django~=5.2.12->-r requirements.txt (line 1))
+  Downloading sqlparse-0.5.5-py3-none-any.whl.metadata (4.7 kB)
+Collecting tzdata (from Django~=5.2.12->-r requirements.txt (line 1))
+  Downloading tzdata-2026.2-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading django-5.2.15-py3-none-any.whl (8.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.3/8.3 MB 7.8 MB/s  0:00:01
+Downloading asgiref-3.11.1-py3-none-any.whl (24 kB)
+Downloading sqlparse-0.5.5-py3-none-any.whl (46 kB)
+Downloading tzdata-2026.2-py2.py3-none-any.whl (349 kB)
+Installing collected packages: tzdata, sqlparse, asgiref, Django
+Successfully installed Django-5.2.15 asgiref-3.11.1 sqlparse-0.5.5 tzdata-2026.2
+
+(myvenv) C:\Users\Brenda\djangogirls> django-admin.exe startproject mysite .
+
+(myvenv) C:\Users\Brenda\djangogirls>dir
+ Volume in drive C has no label.
+ Volume Serial Number is E80C-6FF7
+
+ Directory of C:\Users\Brenda\djangogirls
+
+07/03/2026  08:03 PM    <DIR>          .
+07/03/2026  03:25 PM    <DIR>          ..
+07/03/2026  08:03 PM               684 manage.py
+07/03/2026  08:03 PM    <DIR>          mysite
+07/03/2026  03:27 PM    <DIR>          myvenv
+07/03/2026  07:53 PM                17 requirements.txt
+               2 File(s)            701 bytes
+               4 Dir(s)  416,393,367,552 bytes free
+
+(myvenv) C:\Users\Brenda\djangogirls> edit settings.py
+'edit' is not recognized as an internal or external command,
+operable program or batch file.
+
+(myvenv) C:\Users\Brenda\djangogirls> python manage.py migrate
+Operations to perform:
+  Apply all migrations: admin, auth, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying sessions.0001_initial... OK
+
+(myvenv) C:\Users\Brenda\djangogirls>dir *.sqlite3
+ Volume in drive C has no label.
+ Volume Serial Number is E80C-6FF7
+
+ Directory of C:\Users\Brenda\djangogirls
+
+07/03/2026  09:12 PM           131,072 db.sqlite3
+               1 File(s)        131,072 bytes
+               0 Dir(s)  412,131,479,552 bytes free
+
+(myvenv) C:\Users\Brenda\djangogirls>python manage.py runserver
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 03, 2026 - 21:16:07
+Django version 5.2.15, using settings 'mysite.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[03/Jul/2026 21:18:43] "GET / HTTP/1.1" 200 12068
+Not Found: /favicon.ico
+[03/Jul/2026 21:18:43] "GET /favicon.ico HTTP/1.1" 404 2208
+
+(myvenv) C:\Users\Brenda\djangogirls>
+(myvenv) C:\Users\Brenda\djangogirls>cdcd
+'cdcd' is not recognized as an internal or external command,
+operable program or batch file.
+
+(myvenv) C:\Users\Brenda\djangogirls>
+(myvenv) C:\Users\Brenda\djangogirls>
+(myvenv) C:\Users\Brenda\djangogirls>
+(myvenv) C:\Users\Brenda\djangogirls>fchjbnjmknbvfcdgb bvcvygujnbvbnjm exit
+'fchjbnjmknbvfcdgb' is not recognized as an internal or external command,
+operable program or batch file.
+
+(myvenv) C:\Users\Brenda\djangogirls>
+(myvenv) C:\Users\Brenda\djangogirls>
+(myvenv) C:\Users\Brenda\djangogirls>python manage.py startapp blog
+
+(myvenv) C:\Users\Brenda\djangogirls>cd
+C:\Users\Brenda\djangogirls
+
+(myvenv) C:\Users\Brenda\djangogirls>dir
+ Volume in drive C has no label.
+ Volume Serial Number is E80C-6FF7
+
+ Directory of C:\Users\Brenda\djangogirls
+
+07/03/2026  09:32 PM    <DIR>          .
+07/03/2026  03:25 PM    <DIR>          ..
+07/03/2026  09:32 PM    <DIR>          blog
+07/03/2026  09:12 PM           131,072 db.sqlite3
+07/03/2026  08:03 PM               684 manage.py
+07/03/2026  09:12 PM    <DIR>          mysite
+07/03/2026  03:27 PM    <DIR>          myvenv
+07/03/2026  07:53 PM                17 requirements.txt
+               3 File(s)        131,773 bytes
+               5 Dir(s)  412,130,070,528 bytes free
+
+(myvenv) C:\Users\Brenda\djangogirls> python -m django --version
+5.2.15
+
+(myvenv) C:\Users\Brenda\djangogirls> where python
+C:\Users\Brenda\djangogirls\myvenv\Scripts\python.exe
+C:\Users\Brenda\AppData\Local\Programs\Python\Python314\python.exe
+C:\Users\Brenda\AppData\Local\Microsoft\WindowsApps\python.exe
+
+(myvenv) C:\Users\Brenda\djangogirls>python -c "import django; print(django.__path__)"
+['C:\\Users\\Brenda\\djangogirls\\myvenv\\Lib\\site-packages\\django']
+
+(myvenv) C:\Users\Brenda\djangogirls>python manage.py makemigrations blog
+No changes detected in app 'blog'
+
+(myvenv) C:\Users\Brenda\djangogirls>python manage.py migrate
+Operations to perform:
+  Apply all migrations: admin, auth, contenttypes, sessions
+Running migrations:
+  No migrations to apply.
+
+(myvenv) C:\Users\Brenda\djangogirls>python manage.py creatwsuperuser
+Unknown command: 'creatwsuperuser'. Did you mean createsuperuser?
+Type 'manage.py help' for usage.
+
+(myvenv) C:\Users\Brenda\djangogirls>manage.py help
+
+(myvenv) C:\Users\Brenda\djangogirls>python manage.py createsuperuser
+Username (leave blank to use 'brenda'): Brenda
+Email address: bmiralrio@ivytech.edu
+Password:
+Password (again):
+This password is too short. It must contain at least 8 characters.
+This password is too common.
+Bypass password validation and create user anyway? [y/N]: y
+Superuser created successfully.
+
+(myvenv) C:\Users\Brenda\djangogirls>python manage.py runserver
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 03, 2026 - 23:29:05
+Django version 5.2.15, using settings 'mysite.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[03/Jul/2026 23:29:16] "GET /admin/ HTTP/1.1" 302 0
+[03/Jul/2026 23:29:16] "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4173
+[03/Jul/2026 23:29:16] "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+[03/Jul/2026 23:29:16] "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+[03/Jul/2026 23:29:17] "GET /static/admin/css/login.css HTTP/1.1" 200 951
+[03/Jul/2026 23:29:17] "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+[03/Jul/2026 23:29:17] "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+[03/Jul/2026 23:29:17] "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 2002810
+[03/Jul/2026 23:29:17] "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+[03/Jul/2026 23:29:31] "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+[03/Jul/2026 23:29:31] "GET /admin/ HTTP/1.1" 200 6098
+[03/Jul/2026 23:29:31] "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+[03/Jul/2026 23:29:31] "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+[03/Jul/2026 23:29:31] "GET /static/admin/img/icon-changelink.svg HTTP/1.1"200 380
+
+
+
+
+
+
+
+VS CODE Terminal
+PS C:\Users\Brenda\Module_1_collaboration> python -m django --version
+C:\Users\Brenda\AppData\Local\Programs\Python\Python314\python.exe: No module named django
+PS C:\Users\Brenda\Module_1_collaboration> python -m django --version
+C:\Users\Brenda\AppData\Local\Programs\Python\Python314\python.exe: No module named django
+PS C:\Users\Brenda\Module_1_collaboration> 
+ *  History restored 
+
+PS C:\Users\Brenda\Module_1_collaboration> pip install django
+Collecting django
+  Downloading django-6.0.6-py3-none-any.whl.metadata (3.9 kB)
+Collecting asgiref>=3.9.1 (from django)
+  Using cached asgiref-3.11.1-py3-none-any.whl.metadata (9.3 kB)
+Collecting sqlparse>=0.5.0 (from django)
+  Using cached sqlparse-0.5.5-py3-none-any.whl.metadata (4.7 kB)
+Collecting tzdata (from django)
+  Using cached tzdata-2026.2-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading django-6.0.6-py3-none-any.whl (8.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.4/8.4 MB 7.4 MB/s  0:00:01
+Using cached asgiref-3.11.1-py3-none-any.whl (24 kB)
+Using cached sqlparse-0.5.5-py3-none-any.whl (46 kB)
+Using cached tzdata-2026.2-py2.py3-none-any.whl (349 kB)
+Installing collected packages: tzdata, sqlparse, asgiref, django
+Successfully installed asgiref-3.11.1 django-6.0.6 sqlparse-0.5.5 tzdata-2026.2
+PS C:\Users\Brenda\Module_1_collaboration> /c:/Users/Brenda/Module_1_collaboration/Venv/Scripts/python.exe -m pip install django
+/c:/Users/Brenda/Module_1_collaboration/Venv/Scripts/python.exe 
+: The term '/c:/Users/Brenda/Module_1_collaboration/Venv/Scripts/
+python.exe' is not recognized as the name of a cmdlet, function, 
+script file, or operable program. Check the spelling of the 
+name, or if a path was included, verify that the path is correct 
+and try again.
+At line:1 char:1
++ 
+/c:/Users/Brenda/Module_1_collaboration/Venv/Scripts/python.exe 
+-m pi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (/c:/Users/Brend.. 
+   .ipts/python.exe:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS C:\Users\Brenda\Module_1_collaboration> python -c "import django; print(django.get_version())"
+6.0.6
+PS C:\Users\Brenda\Module_1_collaboration> django-admin startproject mysite cd mysite
+usage: django-admin startproject [-h] [--template TEMPLATE]
+                                 [--extension EXTENSIONS]
+                                 [--name FILES]
+                                 [--exclude [EXCLUDE]]
+                                 [--version] [-v {0,1,2,3}]
+                                 [--settings SETTINGS]
+                                 [--pythonpath PYTHONPATH]
+                                 [--traceback] [--no-color]
+                                 [--force-color]
+                                 name [directory]
+django-admin startproject: error: unrecognized arguments: mysite
+PS C:\Users\Brenda\Module_1_collaboration> django-admin startproject mysite
+PS C:\Users\Brenda\Module_1_collaboration> cd mysite
+PS C:\Users\Brenda\Module_1_collaboration\mysite> dir
+
+
+    Directory: C:\Users\Brenda\Module_1_collaboration\mysite
+
+
+Mode                 LastWriteTime         Length Name           
+----                 -------------         ------ ----           
+d-----          7/3/2026  10:45 PM                mysite         
+-a----          7/3/2026  10:45 PM            684 manage.py      
+
+
+PS C:\Users\Brenda\Module_1_collaboration\mysite> python manage.py startapp blog
+PS C:\Users\Brenda\Module_1_collaboration\mysite> dir manage.py
+
+
+    Directory: C:\Users\Brenda\Module_1_collaboration\mysite
+
+
+Mode                 LastWriteTime         Length Name           
+----                 -------------         ------ ----           
+-a----          7/3/2026  10:45 PM            684 manage.py      
+
+
+PS C:\Users\Brenda\Module_1_collaboration\mysite> python manage.py makemigrations
+Migrations for 'blog':
+  blog\migrations\0001_initial.py
+    + Create model Post
+PS C:\Users\Brenda\Module_1_collaboration\mysite> python manage.py migrate
+Operations to perform:
+  Apply all migrations: admin, auth, blog, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying blog.0001_initial... OK
+  Applying sessions.0001_initial... OK
+PS C:\Users\Brenda\Module_1_collaboration\mysite> dir *.sqlite3
+
+
+    Directory: C:\Users\Brenda\Module_1_collaboration\mysite
+
+
+Mode                 LastWriteTime         Length Name           
+----                 -------------         ------ ----           
+-a----          7/3/2026  10:58 PM         139264 db.sqlite3     
+
+
+PS C:\Users\Brenda\Module_1_collaboration\mysite> python manage.py runserver
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 03, 2026 - 22:59:10
+Django version 6.0.6, using settings 'mysite.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+[03/Jul/2026 22:59:35] "GET / HTTP/1.1" 200 12068
+C:\Users\Brenda\Module_1_collaboration\mysite\blog\admin.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 03, 2026 - 23:11:28
+Django version 6.0.6, using settings 'mysite.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+PS C:\Users\Brenda\Module_1_collaboration\mysite> python manage.py makemigrations
+No changes detected
+PS C:\Users\Brenda\Module_1_collaboration\mysite> 
